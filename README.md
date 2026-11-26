@@ -1,6 +1,6 @@
 # 🩸 Khoon — Lahore Blood Connect
 
-**Live App:** [khoon-lahore.streamlit.app]([https://streamlit.app](https://khoon-lahore.streamlit.app/))  
+**Live App:** [khoon-lahore.streamlit.app](https://khoon-lahore.streamlit.app/)
 **Donor Registration Form:** [Register via Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSd3krS-WmWd_lShF0ERhxWOzqUmDhXoEZpE5gnjm0FRC2UNYQ/viewform)
 
 A lightweight, real-time web application built to help patients and families in Lahore locate verified, medically compatible blood donors during urgent blood shortages.
@@ -38,7 +38,7 @@ During medical emergencies in Lahore, finding a matching blood donor often depen
 ## 🚀 Run Locally
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/scoutfossil10/khoon-lahore
    cd khoon-lahore
    ```
 2. **Install Streamlit:**
@@ -60,4 +60,5 @@ During medical emergencies in Lahore, finding a matching blood donor often depen
 This is an independent student-built community project and **not** an official emergency medical service. For life-threatening emergencies in Punjab, always call **Rescue 1122**.
 
 ---
-Built by **Muhammad Rehan Javed** | [GitHub]([https://github.com](https://github.com/scoutfossil10/khoon-lahore)) • [LinkedIn]([https://linkedin.com](https://www.linkedin.com/in/muhammad-rehan-javed-847701211/))
+Built by **Muhammad Rehan Javed** | [GitHub](https://github.com/scoutfossil10) • [LinkedIn](https://www.linkedin.com/in/muhammad-rehan-javed-847701211/)
+
